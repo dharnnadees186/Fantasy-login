@@ -1,0 +1,114 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f4f4;
+}
+
+
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px; 
+  text-align: center;
+  background: linear-gradient(135deg, #beb0ae, #b3718f);
+  color: white;
+}
+
+ 
+
+.login-form h2 {
+  margin-bottom: 20px;
+}
+
+.login-form input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 5px;
+
+}
+.logo{
+  margin-bottom: 50px;
+}
+
+.login-form button {
+  display: block;
+  margin-bottom: 10px;
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+.login-form button:hover {
+  background: #ddd;
+}
+
+.login-form a {
+  color: #fff;
+  text-decoration: underline;
+}
+.login-form p{
+  margin-top: 18px;
+  text-align: center;
+}
+
+.checkbox-container{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0 20px 0;
+}
+
+.checkbox-container input{
+  width: auto;
+  margin: 0;
+}
+ 
+@media (max-width:786px){
+  .login-form{
+    padding: 30px 20px;
+  }
+  .login-form{
+    font-size: 26px;
+  }
+  
+}
+
+
+
+@media (max-width:480px){
+  body{
+    align-items: flex-start;
+    padding-top: 40px;
+  }
+  .login-form{
+    max-width: 100%;
+    padding: 25px 15px;
+    border-radius: 0;
+  }
+  .login-form h1{
+    font-size: 22px;
+
+  }
+}
